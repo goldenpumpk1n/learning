@@ -63,13 +63,6 @@ function uf() {
     requestAnimationFrame(uf);
 }
 
-window.addEventListener("keydown", function(event){
-        const key = event.key.toLowerCase();
-        if (key in keypressed) {
-            keypressed[key] = true;
-        }
-    });
-
 function shw() {
     hd = false;
     fg.classList.remove('hidden');
